@@ -1,0 +1,16 @@
+Student_ID,Name,Age,Gender,Department,Study_Hours_Per_Day,Attendance_Percentage,Assignments_Completed,Midterm_Score,Final_Score,Result
+1001,Alice,20,Female,Computer Science,3.5,92,10,82,88,Pass
+1002,Bob,21,Male,Electronics,2.0,80,8,70,75,Pass
+1003,Charlie,19,Male,Mechanical,4.0,95,10,91,94,Pass
+1004,Diana,22,Female,Civil,1.5,68,6,58,62,Pass
+1005,Ethan,20,Male,Computer Science,5.0,98,10,95,97,Pass
+1006,Fiona,21,Female,Information Technology,2.5,85,9,74,79,Pass
+1007,George,23,Male,Electrical,1.0,60,5,45,50,Fail
+1008,Hannah,20,Female,Computer Science,4.5,96,10,92,96,Pass
+1009,Ian,22,Male,Civil,2.8,78,7,65,69,Pass
+1010,Julia,19,Female,Mechanical,3.8,90,9,84,87,Pass
+1011,Kevin,21,Male,Computer Science,2.2,73,8,68,70,Pass
+1012,Lisa,20,Female,Information Technology,4.2,94,10,89,93,Pass
+1013,Michael,23,Male,Electronics,1.8,65,6,52,56,Fail
+1014,Nina,21,Female,Computer Science,3.0,88,9,80,84,Pass
+1015,Oscar,22,Male,Mechanical,2.7,82,8,72,76,Pass
